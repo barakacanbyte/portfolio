@@ -3,6 +3,7 @@ import { profile } from "../data/portfolioData";
 const socialLinks = [
   { href: profile.github, icon: "fa-github", label: "GitHub" },
   { href: profile.linkedin, icon: "fa-linkedin", label: "LinkedIn" },
+  { href: profile.instagram, icon: "fa-instagram", label: "Instagram" },
   { href: profile.medium, icon: "fa-medium", label: "Medium" },
   { href: profile.whatsapp, icon: "fa-whatsapp", label: "WhatsApp" },
 ];
@@ -37,7 +38,7 @@ const Footer = () => {
               </a>
             ))}
           </div>
-          <p className="text-secondary mt-4 text-center">© {year}</p>
+          <p className="text-secondary mt-4 text-center" suppressHydrationWarning>© {year}</p>
         </div>
       </div>
     </footer>

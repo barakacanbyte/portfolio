@@ -20,9 +20,9 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-12 sm:py-16 md:py-20">
+    <section id="contact" className="border-t border-muted py-12 sm:py-16 md:py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader title="Contact Me" number="05" />
+        <SectionHeader title="Contact Me" number="07" />
 
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
           <div className="lg:w-1/2 w-full">
@@ -101,7 +101,7 @@ const Contact = () => {
                 type="submit"
                 className="button-hover-effect self-start px-7 py-4 border border-primary rounded-full bg-transparent text-xl font-medium"
               >
-                <span className="text-primary">Send Now</span>
+                <span className="text-primary-dark">Send Now</span>
               </button>
             </form>
             <p className="text-secondary text-sm mt-6">
@@ -134,6 +134,14 @@ const Contact = () => {
                 className="text-lg sm:text-xl text-secondary hover:text-primary transition-colors"
               >
                 LinkedIn <i className="fab fa-linkedin ml-2" />
+              </a>
+              <a
+                href={profile.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-lg sm:text-xl text-secondary hover:text-primary transition-colors"
+              >
+                Instagram <i className="fab fa-instagram ml-2" />
               </a>
               <a
                 href={profile.medium}

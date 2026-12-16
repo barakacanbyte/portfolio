@@ -12,9 +12,9 @@ const Projects = () => {
   );
 
   return (
-    <section id="projects" className="bg-muted py-12 sm:py-16 md:py-20">
+    <section id="projects" className="py-12 sm:py-16 md:py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader title="Latest Projects" number="04" />
+        <SectionHeader title="Latest Projects" number="03" />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-12 items-start">
           {slice.map((project) => (

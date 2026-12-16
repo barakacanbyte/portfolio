@@ -6,7 +6,7 @@ const bgImg = `${import.meta.env.BASE_URL}images/home/about-me/resume-bg-img.svg
 const About = () => (
   <section
     id="about"
-    className="bg-muted py-12 sm:py-16 md:py-20 relative overflow-hidden"
+    className="border-t border-muted py-12 sm:py-16 md:py-20 relative overflow-hidden"
   >
     <div className="absolute top-0 w-full px-4 sm:px-9 pointer-events-none opacity-40">
       <img src={bgImg} alt="" className="w-full h-auto" />
@@ -16,7 +16,7 @@ const About = () => (
       <SectionHeader title="About Me" number="01" />
 
       <div className="max-w-3xl">
-        <p className="text-secondary text-base sm:text-lg whitespace-pre-line">
+        <p className="text-secondary text-base sm:text-lg leading-relaxed">
           {profile.about}
         </p>
       </div>

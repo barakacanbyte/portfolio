@@ -1,6 +1,8 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Building from "./components/Building";
+import Experience from "./components/Experience";
 import Certifications from "./components/Certifications";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
@@ -15,9 +17,11 @@ function App() {
       <main>
         <Hero />
         <About />
-        <Certifications />
-        <Skills />
+        <Building />
         <Projects />
+        <Experience />
+        <Skills />
+        <Certifications />
         <Contact />
       </main>
       <Footer />

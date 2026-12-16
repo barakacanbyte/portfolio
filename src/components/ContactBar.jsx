@@ -46,6 +46,15 @@ const ContactBar = () => (
         <i className="fa-brands fa-linkedin text-lg" />
       </a>
       <a
+        href={profile.instagram}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hover:text-primary transition-colors"
+        aria-label="Instagram"
+      >
+        <i className="fa-brands fa-instagram text-lg" />
+      </a>
+      <a
         href={profile.medium}
         target="_blank"
         rel="noopener noreferrer"

@@ -20,7 +20,7 @@ const Skills = () => (
         alt=""
         className="absolute top-0 left-0 -translate-y-1/2 w-48 sm:w-60 h-auto hidden sm:block pointer-events-none"
       />
-      <SectionHeader title="Skills" number="03" />
+      <SectionHeader title="Skills" number="05" />
 
       <div className="max-w-3xl mx-auto space-y-8 sm:space-y-10">
         {skillCategories.map((category) => (

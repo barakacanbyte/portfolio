@@ -2,9 +2,9 @@ import { certifications } from "../data/portfolioData";
 import SectionHeader from "./SectionHeader";
 
 const Certifications = () => (
-  <section id="certifications" className="py-12 sm:py-16 md:py-20">
+  <section id="certifications" className="border-t border-muted py-12 sm:py-16 md:py-20">
     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-      <SectionHeader title="Certifications" number="02" />
+      <SectionHeader title="Certifications" number="06" />
 
       <div className="space-y-8 sm:space-y-12">
         {certifications.map((cert, index) => (

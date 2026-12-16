@@ -8,6 +8,7 @@ export default {
       },
       colors: {
         primary: "#a18072",
+        "primary-dark": "#7d5f52",
         secondary: "#7e7e7e",
         muted: "#f0f0f0",
         border: "#c0d8e0",
