@@ -1,16 +1,17 @@
 export const profile = {
   name: "Baraka",
   fullName: "Baraka Mangesho",
-  title: "Co-founder & Tech Lead, Braintel Innovations",
-  heroHeadline: "I'm building Braintel.",
-  heroSubline:
-    "Co-founder & Tech Lead at Braintel Innovations. Right now we're building grcHero: practical security and compliance for teams that build software.",
+  title: "Software Engineer",
+  heroRole: "Software Engineer and Aspiring Author",
+  heroLearning:
+    "Practising and sharpening my skills on DevOps and Cyber Security",
+  tagline: "i build and explore on Blockchain/Web3",
   email: "barakajm@braintel.co.tz",
   phone: "+255 654 246 975",
   phoneHref: "https://wa.me/255654246975",
   whatsapp: "https://wa.me/255654246975",
   about:
-    "I'm a software engineer from Dar es Salaam who builds products end to end, from smart contracts and mobile apps to backends and the security work around them. With my partner Charles Johnbosco I co-founded Braintel Innovations, where I lead technology. Before Braintel I spent 2+ years as a freelance on-chain data analyst and built NEDAPAY, a cross-border payments app on Base. BSc Computer Science, University of Dar es Salaam.",
+    "I'm a software engineer from Dar es Salaam who builds products end to end, from smart contracts and mobile apps to backends and the security work around them. I'm the engineering lead at NEDAPAY, a cross-border payments app on Base, and I'm building Braintel Innovations. Before that I spent 2+ years as a freelance on-chain data analyst. BSc Computer Science, University of Dar es Salaam.",
   github: "https://github.com/barakacanbyte",
   linkedin: "https://linkedin.com/in/barakamangesho",
   instagram: "https://instagram.com/the_basnya",
@@ -23,7 +24,7 @@ export const building = {
     name: "Braintel Innovations",
     tagline: "The vision",
     // Vision sentence is the default wording from the brief; replace if Baraka writes his own.
-    text: "Braintel is a software, AI and IT governance company I co-founded in Dar es Salaam. Our aim: to grow into an innovative company whose work makes a real difference, building software that is done right, from Tanzania for the world.",
+    text: "Braintel is a software, AI and IT governance company I'm building in Dar es Salaam. Our aim: to grow into an innovative company whose work makes a real difference, building software that is done right, from Tanzania for the world.",
     motto: "Build it right.",
     services: [
       "Software development",
@@ -31,7 +32,6 @@ export const building = {
       "IT governance & compliance",
       "Training",
     ],
-    role: "Partner & Technology Lead",
     url: "https://braintel.co.tz",
     linkLabel: "Visit braintel.co.tz",
   },
@@ -59,12 +59,6 @@ export const experience = [
     // TODO(baraka): add NEDAPAY dates, e.g. "May 2025 – Nov 2026". Hidden on the page while null.
     period: null,
     location: null,
-  },
-  {
-    role: "Partner & Technology Lead",
-    org: "Braintel Innovations",
-    period: "Dec 2026 – Present",
-    location: "Dar es Salaam",
   },
   {
     role: "Freelance Data & On-chain Analyst",

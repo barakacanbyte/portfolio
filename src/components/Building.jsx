@@ -66,7 +66,7 @@ const Building = () => {
   return (
     <section id="building" className="bg-muted py-12 sm:py-16 md:py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader title="What I'm building" number="02" />
+        <SectionHeader title="What I'm building" number="03" />
 
         {/* 1. The company */}
         <article className="bg-white rounded-2xl p-6 sm:p-10 flex flex-col gap-5">
@@ -90,7 +90,6 @@ const Building = () => {
               </li>
             ))}
           </ul>
-          <Role>My role: {company.role}</Role>
           <div className="flex flex-wrap gap-3 pt-1">
             <LinkButton href={company.url}>{company.linkLabel}</LinkButton>
           </div>

@@ -2,7 +2,7 @@ import { experience } from "../data/portfolioData";
 import SectionHeader from "./SectionHeader";
 
 const Experience = () => (
-  <section id="experience" className="bg-muted py-12 sm:py-16 md:py-20">
+  <section id="experience" className="border-t border-muted py-12 sm:py-16 md:py-20">
     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
       <SectionHeader title="Experience" number="04" />
 
